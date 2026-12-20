@@ -1,7 +1,7 @@
 # Pricing
 
 - **The skill** is free and open source (Apache-2.0).
-- **ChatCut Desktop** is free to download for macOS 13+ and Windows x64.
+- **ChatCut Desktop** is free to download for macOS 13+, Windows 10+ x64, and Linux x64 (glibc, AppImage).
 - **Recreations** are generated in the cloud and need a ChatCut membership. They use the
   membership's credits ([pricing](https://chatcut.io/pricing?utm_source=github&utm_medium=docs&utm_campaign=oss_viral_cloner)).
 

@@ -40,7 +40,7 @@ npx skills add ChatCut-Inc/viral-video-cloner -g
 用我当领舞，复刻这段舞：<视频链接或本地文件>（附上 me.jpg）
 ```
 
-第一次用时，技能会帮你装好 [ChatCut 桌面端](https://chatcut.io/zh/viralvideocloner?utm_source=github&utm_medium=readme&utm_campaign=oss_viral_cloner&utm_content=install_zh)（免费，支持 macOS 和 Windows），并接到你的 AI 助手上。需要登录时，AI 助手会引导你完成登录，再在原对话继续。如果工具或 Skill 尚未加载，它会按当前 AI 助手应用的要求，选择刷新、重启后恢复原对话，或新开对话。需要新对话时，它会提供一段完整的可复制提示语，带上你的需求、素材和已完成的安装状态。复刻需要 ChatCut 会员。开始生成前，AI 助手会先告诉你成片多长、大约花多少积分，你同意了才开始。
+第一次用时，技能会帮你装好 [ChatCut 桌面端](https://chatcut.io/zh/viralvideocloner?utm_source=github&utm_medium=readme&utm_campaign=oss_viral_cloner&utm_content=install_zh)（免费，支持 macOS、Windows 和 Linux x64），并接到你的 AI 助手上。需要登录时，AI 助手会引导你完成登录，再在原对话继续。如果工具或 Skill 尚未加载，它会按当前 AI 助手应用的要求，选择刷新、重启后恢复原对话，或新开对话。需要新对话时，它会提供一段完整的可复制提示语，带上你的需求、素材和已完成的安装状态。复刻需要 ChatCut 会员。开始生成前，AI 助手会先告诉你成片多长、大约花多少积分，你同意了才开始。
 
 ## 能做什么
 
@@ -113,7 +113,7 @@ npx skills add ChatCut-Inc/viral-video-cloner -g
 
 **爆款视频复刻是什么？** ChatCut 的一个 Skill，帮你复刻喜欢的视频。给 AI 助手原视频和你的照片或素材，它会保留原片的动作和运镜，把人、产品或场景换成你的。
 
-**支持哪些 AI 助手？** 能在你电脑上运行的 AI 助手，比如 Claude Code 和 Codex（macOS 13 及以上或 Windows x64）。纯网页聊天和云端沙箱连不到 ChatCut 桌面端。第一次用时，助手会帮你装好 ChatCut。
+**支持哪些 AI 助手？** 能在你电脑上运行的 AI 助手，比如 Claude Code 和 Codex（macOS 13 及以上、Windows 10+ x64 或带图形桌面的 Linux x64 glibc）。纯网页聊天和云端沙箱连不到 ChatCut 桌面端。第一次用时，助手会帮你装好 ChatCut。
 
 **没有 AI 助手也能用吗？** 能。下载 [ChatCut 桌面端](https://chatcut.io/zh/viralvideocloner?utm_source=github&utm_medium=readme&utm_campaign=oss_viral_cloner&utm_content=faq_zh)，在 Skills 里打开爆款视频复刻，填上原视频和你的照片或素材就行。
 
