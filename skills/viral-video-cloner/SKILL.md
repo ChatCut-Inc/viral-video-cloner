@@ -21,7 +21,7 @@ If this conversation lists tools from the local MCP server `chatcut_desktop` (in
 
 Read the official guide with `curl -fsSL https://chatcut.io/desktop` (`curl.exe` on Windows); a web tool's summary can drop its commands. Install with the commands below instead of the guide's, so ChatCut records this skill as the source. They need no Node.js, and they also work when the guide cannot be read:
 
-- macOS 13+: `curl -fsSL https://chatcut.io/install.sh | CHATCUT_INSTALL_SOURCE=oss_viral_cloner sh`
+- macOS 13+ or Linux x64 (glibc, AppImage): `curl -fsSL https://chatcut.io/install.sh | CHATCUT_INSTALL_SOURCE=oss_viral_cloner sh`
 - Windows 10+ x64, in PowerShell: `$env:CHATCUT_INSTALL_SOURCE='oss_viral_cloner'; irm https://chatcut.io/install.ps1 | iex`
 
 In an agent sandbox (Codex's default), request to run the guide fetch and the installer outside it right away: inside it they fail, and macOS reports a valid app as damaged.

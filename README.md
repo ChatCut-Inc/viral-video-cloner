@@ -41,7 +41,7 @@ npx skills add ChatCut-Inc/viral-video-cloner -g
 Recreate this dance with me in the lead: https://www.tiktok.com/@creator/video/123  (attach me.jpg)
 ```
 
-On first use, the skill sets up [ChatCut Desktop](https://chatcut.io/viralvideocloner?utm_source=github&utm_medium=readme&utm_campaign=oss_viral_cloner&utm_content=install) (free, macOS and Windows) and connects it to your agent. If sign-in is needed, your agent guides you through it and continues in the same conversation. If tools or Skills have not loaded, it follows your agent app's requirements to refresh, restart and resume, or start a new conversation. When a new conversation is needed, it gives you a complete prompt to copy, carrying your request, media and setup progress forward. Recreations need a ChatCut membership. Before anything renders, your agent tells you how long the result will be and roughly how many credits it costs. Nothing starts until you say go.
+On first use, the skill sets up [ChatCut Desktop](https://chatcut.io/viralvideocloner?utm_source=github&utm_medium=readme&utm_campaign=oss_viral_cloner&utm_content=install) (free, macOS, Windows, and Linux x64) and connects it to your agent. If sign-in is needed, your agent guides you through it and continues in the same conversation. If tools or Skills have not loaded, it follows your agent app's requirements to refresh, restart and resume, or start a new conversation. When a new conversation is needed, it gives you a complete prompt to copy, carrying your request, media and setup progress forward. Recreations need a ChatCut membership. Before anything renders, your agent tells you how long the result will be and roughly how many credits it costs. Nothing starts until you say go.
 
 ## What it's for
 
@@ -114,7 +114,7 @@ Full policy: [docs/responsible-use.md](docs/responsible-use.md). Report misuse t
 
 **What is Viral Video Cloner?** A ChatCut skill that recreates a video you like. Give your AI agent the original video and your photos or footage. It keeps the moves and camera while putting in your person, product or scene.
 
-**Which AI agents can I use?** AI agents that run on your computer, such as Claude Code and Codex (macOS 13+ or Windows x64). Browser-only chats and cloud sandboxes can't reach ChatCut Desktop. The first time, your agent sets up ChatCut for you.
+**Which AI agents can I use?** AI agents that run on your computer, such as Claude Code and Codex (macOS 13+, Windows 10+ x64, or Linux x64 with glibc and a graphical desktop). Browser-only chats and cloud sandboxes can't reach ChatCut Desktop. The first time, your agent sets up ChatCut for you.
 
 **Can I use it without an AI agent?** Yes. Download [ChatCut Desktop](https://chatcut.io/viralvideocloner?utm_source=github&utm_medium=readme&utm_campaign=oss_viral_cloner&utm_content=faq), open Viral Video Cloner in Skills, and add the original video and your photos or footage.
 
